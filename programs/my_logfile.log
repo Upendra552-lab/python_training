@@ -1,0 +1,15 @@
+INFO : 18_program_on_capturing_logs.py : 2026-03-13 13:01:22,782 : This is a test message
+WARNING : 18_program_on_capturing_logs.py : 2026-03-13 13:01:22,783 : This is a warning message
+ERROR : 18_program_on_capturing_logs.py : 2026-03-13 13:01:22,783 : This is a error message
+CRITICAL : 18_program_on_capturing_logs.py : 2026-03-13 13:01:22,783 : This is a critical message
+DEBUG : 18_program_on_capturing_logs.py : 2026-03-13 13:01:22,783 : This is a debug message
+INFO : 18_program_on_capturing_logs.py : 2026-03-13 13:01:22,783 : Start of the program
+INFO : 18_program_on_capturing_logs.py : 2026-03-13 13:01:22,783 : Reached try-block
+INFO : 18_program_on_capturing_logs.py : 2026-03-13 13:01:22,784 : Reached Exception except block
+ERROR : 18_program_on_capturing_logs.py : 2026-03-13 13:01:22,784 : Not able to open file: Because of : [Errno 2] No such file or directory: 'D:\\some\\wrong\\file.txt'
+WARNING : 18_program_on_capturing_logs.py : 2026-03-13 13:01:22,784 : In this block, you are not ending the program using exit(). program may continue to execute till end
+INFO : 18_program_on_capturing_logs.py : 2026-03-13 13:01:22,784 : Reached finally-block
+INFO : 18_program_on_capturing_logs.py : 2026-03-13 13:01:22,784 : Reached Exception except block
+ERROR : 18_program_on_capturing_logs.py : 2026-03-13 13:01:22,784 : Not able to close file: Because of : name 'my_file_handle' is not defined
+DEBUG : 18_program_on_capturing_logs.py : 2026-03-13 13:01:22,784 : May be you can check path provided in open() function
+INFO : 18_program_on_capturing_logs.py : 2026-03-13 13:01:22,784 : Program End

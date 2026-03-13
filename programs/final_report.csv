@@ -1,0 +1,86 @@
+IP,DATE,URL,ALL_URLS,ALL_PARAGRAPHS,LOGO,MAIN_PARAGRAPH,MAIN_MENU,TITLE,ATTRIBUTE_NAMES,ATTRIBUTE_VALUES
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,https://www.python.org/psf/,Notice: This page displays a fallback because interactive scripts did not run. Possible causes include disabled JavaScript or failure to load scripts or stylesheets.,python™,Python is a programming language that lets you work quickly and integrate systems more effectively. Learn More,About,Welcome to Python.org,defer,
+123.123.123.123,26/Apr/2000,http://search.netscape.com/Computers/Data_Formats/Document/Text/RTF,https://docs.python.org,"The core of extensible programming is defining functions. Python allows mandatory and optional arguments, keyword arguments, and even arbitrary argument lists. More about defining functions in Python 3",DUMMY DATA,DUMMY DATA,Downloads,DUMMY DATA,file-types,"bz2,chm,dmg,exe,gz,json,msi,msix,pdf,pkg,tgz,xz,zip"
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,https://pypi.org/,"Lists (known as arrays in other languages) are one of the compound data types that Python understands. Lists can be indexed, sliced and manipulated with other built-in functions. More about lists in Python 3",DUMMY DATA,DUMMY DATA,Documentation,DUMMY DATA,data-domain,python.org
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,https://donate.python.org/,"Calculations are simple with Python, and expression syntax is straightforward: the operators +, -, * and / work as expected; parentheses () can be used for grouping. More about simple math functions in Python 3.",DUMMY DATA,DUMMY DATA,Community,DUMMY DATA,src,https://analytics.python.org/js/script.file-downloads.outbound-links.js
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,https://www.linkedin.com/company/python-software-foundation/,"Python knows the usual control flow statements that other languages speak — if, for, while and range — with some of its own twists, of course. More control flow tools in Python 3",DUMMY DATA,DUMMY DATA,Success Stories,DUMMY DATA,DUMMY DATA,DUMMY DATA
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,https://fosstodon.org/@ThePSF,"Experienced programmers in any other language can pick up Python very quickly, and beginners find the clean syntax and indentation structure easy to learn. Whet your appetite with our Python 3 overview.",DUMMY DATA,DUMMY DATA,News,DUMMY DATA,DUMMY DATA,DUMMY DATA
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,https://twitter.com/ThePSF,Python is a programming language that lets you work quickly and integrate systems more effectively. Learn More,DUMMY DATA,DUMMY DATA,Events,DUMMY DATA,DUMMY DATA,DUMMY DATA
+123.123.123.123,26/Apr/2000,http://search.netscape.com/Computers/Data_Formats/Document/Text/RTF,http://brochure.getpython.info/,"Whether you're new to programming or an experienced developer, it's easy to learn and use Python.",DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,https://docs.python.org/3/license.html,Start with our Beginner’s Guide,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,https://wiki.python.org/moin/BeginnersGuide,Python source code and installers are available for download for all versions!,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,https://docs.python.org/3/faq/,Latest: Python 3.14.3,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,https://translations.python.org/,"Documentation for Python's standard library, along with tutorials and guides, are available online.",DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,https://peps.python.org,docs.python.org,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+123.123.123.123,26/Apr/2000,http://search.netscape.com/Computers/Data_Formats/Document/Text/RTF,https://wiki.python.org/moin/PythonBooks,Looking for work or have a Python related position that you're trying to hire for? Our relaunched community-run job board is the place to go.,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,https://wiki.python.org/moin/,jobs.python.org,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,http://pyfound.blogspot.com/,More,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,http://pycon.blogspot.com/,More,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,http://planetpython.org/,More,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,https://wiki.python.org/moin/PythonEventsCalendar#Submitting_an_Event,Building Robust Codebases with Python's Type Annotations by John Lekberg,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+123.123.123.123,26/Apr/2000,http://search.netscape.com/Computers/Data_Formats/Document/Text/RTF,http://docs.python.org/3/tutorial/introduction.html#using-python-as-a-calculator,More,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,https://surveys.jetbrains.com/s3/python-developers-survey-2026,"The mission of the Python Software Foundation is to promote, protect, and advance the Python programming language, and to support and facilitate the growth of a diverse and international community of Python programmers. Learn more ",DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,https://docs.python.org,"
+Become a Member
+Donate to the PSF
+",DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,https://blog.python.org,"
+Copyright ©2001-2026.
+                             Python Software Foundation
+                             Legal Statements
+                             Privacy Notice
+
+",DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,https://blog.python.org/2026/03/python-3150-alpha-7/,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,https://blog.python.org/2026/03/cpython-codebase-growth/,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+123.123.123.123,26/Apr/2000,http://search.netscape.com/Computers/Data_Formats/Document/Text/RTF,https://blog.python.org/2026/03/python-31213-31115-31020/,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,https://blog.python.org/2026/03/the-python-insider-blog-has-moved/,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,https://pyfound.blogspot.com/2026/02/join-the-python-security-response-team.html,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,https://www.djangoproject.com/,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,https://trypyramid.com/,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+DUMMY DATA,DUMMY DATA,DUMMY DATA,https://bottlepy.org,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+DUMMY DATA,DUMMY DATA,DUMMY DATA,https://www.tornadoweb.org/,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+DUMMY DATA,DUMMY DATA,DUMMY DATA,https://flask.palletsprojects.com/,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+DUMMY DATA,DUMMY DATA,DUMMY DATA,https://litestar.dev/,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+DUMMY DATA,DUMMY DATA,DUMMY DATA,https://fastapi.tiangolo.com/,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+DUMMY DATA,DUMMY DATA,DUMMY DATA,https://wiki.python.org/moin/TkInter,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+DUMMY DATA,DUMMY DATA,DUMMY DATA,https://wiki.gnome.org/Projects/PyGObject,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+DUMMY DATA,DUMMY DATA,DUMMY DATA,https://riverbankcomputing.com/software/pyqt/intro,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+DUMMY DATA,DUMMY DATA,DUMMY DATA,https://wiki.qt.io/Qt_for_Python,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+DUMMY DATA,DUMMY DATA,DUMMY DATA,https://kivy.org/,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+DUMMY DATA,DUMMY DATA,DUMMY DATA,https://www.wxpython.org/,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+DUMMY DATA,DUMMY DATA,DUMMY DATA,https://dearpygui.readthedocs.io/en/latest/,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+DUMMY DATA,DUMMY DATA,DUMMY DATA,https://pytorch.org/,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+DUMMY DATA,DUMMY DATA,DUMMY DATA,https://www.tensorflow.org/,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+DUMMY DATA,DUMMY DATA,DUMMY DATA,https://scikit-learn.org/,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+DUMMY DATA,DUMMY DATA,DUMMY DATA,https://huggingface.co/docs/transformers/,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+DUMMY DATA,DUMMY DATA,DUMMY DATA,https://docs.anthropic.com/,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+DUMMY DATA,DUMMY DATA,DUMMY DATA,https://langchain.com/,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+DUMMY DATA,DUMMY DATA,DUMMY DATA,https://scipy.org/,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+DUMMY DATA,DUMMY DATA,DUMMY DATA,https://pandas.pydata.org/,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+DUMMY DATA,DUMMY DATA,DUMMY DATA,https://ipython.org/,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+DUMMY DATA,DUMMY DATA,DUMMY DATA,https://buildbot.net/,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+DUMMY DATA,DUMMY DATA,DUMMY DATA,https://trac.edgewall.org/,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+DUMMY DATA,DUMMY DATA,DUMMY DATA,https://www.roundup-tracker.org/,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+DUMMY DATA,DUMMY DATA,DUMMY DATA,https://docs.ansible.com/,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+DUMMY DATA,DUMMY DATA,DUMMY DATA,https://saltproject.io/,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+DUMMY DATA,DUMMY DATA,DUMMY DATA,https://www.openstack.org/,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+DUMMY DATA,DUMMY DATA,DUMMY DATA,https://xon.sh/,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+DUMMY DATA,DUMMY DATA,DUMMY DATA,http://brochure.getpython.info/,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+DUMMY DATA,DUMMY DATA,DUMMY DATA,https://docs.python.org/3/license.html,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+DUMMY DATA,DUMMY DATA,DUMMY DATA,https://wiki.python.org/moin/BeginnersGuide,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+DUMMY DATA,DUMMY DATA,DUMMY DATA,https://docs.python.org/3/faq/,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+DUMMY DATA,DUMMY DATA,DUMMY DATA,https://translations.python.org/,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+DUMMY DATA,DUMMY DATA,DUMMY DATA,https://peps.python.org,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+DUMMY DATA,DUMMY DATA,DUMMY DATA,https://wiki.python.org/moin/PythonBooks,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+DUMMY DATA,DUMMY DATA,DUMMY DATA,https://wiki.python.org/moin/,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+DUMMY DATA,DUMMY DATA,DUMMY DATA,http://pyfound.blogspot.com/,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+DUMMY DATA,DUMMY DATA,DUMMY DATA,http://pycon.blogspot.com/,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+DUMMY DATA,DUMMY DATA,DUMMY DATA,http://planetpython.org/,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+DUMMY DATA,DUMMY DATA,DUMMY DATA,https://wiki.python.org/moin/PythonEventsCalendar#Submitting_an_Event,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+DUMMY DATA,DUMMY DATA,DUMMY DATA,https://devguide.python.org/,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+DUMMY DATA,DUMMY DATA,DUMMY DATA,https://github.com/python/cpython/issues,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+DUMMY DATA,DUMMY DATA,DUMMY DATA,https://mail.python.org/mailman/listinfo/python-dev,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+DUMMY DATA,DUMMY DATA,DUMMY DATA,https://github.com/python/pythondotorg/issues,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+DUMMY DATA,DUMMY DATA,DUMMY DATA,https://status.python.org/,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
+DUMMY DATA,DUMMY DATA,DUMMY DATA,https://policies.python.org/python.org/Privacy-Notice/,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA,DUMMY DATA
